@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.GifList" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/screen_bg</item>
+    </style>
+</resources>

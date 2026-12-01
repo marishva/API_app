@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GIF-лента</string>
+    <string name="search_query">chihuahua</string>
+    <string name="loading">Загрузка…</string>
+    <string name="error_title">Не удалось загрузить</string>
+    <string name="error_message">Проверьте интернет и повторите попытку</string>
+    <string name="retry">Повторить</string>
+    <string name="image_desc">GIF-картинка</string>
+    <string name="item_number">№%1$d</string>
+</resources>
